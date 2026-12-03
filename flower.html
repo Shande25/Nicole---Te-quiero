@@ -9,12 +9,9 @@
     <title>Flower</title>
   </head>
   <body class="container">
-    <audio src="" autoplay></audio>
-    <div id="lyrics">
-     
+<audio src="sound/ELLA  BLESSD ( VIDEO OFICIAL ) - SIEMPRE BLESSD 💙.mp3" autoplay></audio>
     </div>
     <h1 class="titulo">Te quiero mucho mi Nicole, siempre estare contigo</h1>
-  
     <div class="night"></div>
     <div class="flowers">
       <div class="flower flower--1">
@@ -328,4 +325,14 @@
     <script src="anim.js"></script>
     <script src="main.js"></script>
   </body>
+<script>
+  const musica = document.querySelector("audio");
+
+  musica.addEventListener("loadedmetadata", () => {
+    musica.currentTime = 19;
+    musica.volume = 0.2;
+    musica.play();
+  });
+</script>
+<div id="lyrics">
 </html>
